@@ -691,6 +691,18 @@
 1138501
 1138502
 1138503
+1138505
+1138506
+1138508
+1138509
+1138510
+1138511
+1138514
+1138515
+1138518
+1138524
+1138526
+1138527
 1185979
 141971
 142385
@@ -4747,6 +4759,56 @@
 166916
 166917
 166918
+167416
+167417
+167419
+167420
+167421
+167422
+167423
+167424
+167426
+167427
+167441
+167442
+167443
+167445
+167446
+167447
+167449
+167450
+167451
+167452
+167453
+167455
+167456
+167457
+167458
+167459
+167460
+167462
+167463
+167464
+167465
+167466
+167467
+167468
+167469
+167470
+167471
+167472
+167473
+167474
+167475
+167476
+167477
+167478
+167479
+167480
+167481
+167482
+167483
+167484
 1680495
 1749306
 1919265
@@ -4813,6 +4875,7 @@ https://himalayas.app/companies/abridge/jobs/it-operations-specialist
 https://himalayas.app/companies/absolute-disclosure/jobs/attorney-work-from-home-remote-document-review-projects
 https://himalayas.app/companies/absolute-elder-care/jobs/virtual-health-medical-assistant-patient-advocate?utm_source=api
 https://himalayas.app/companies/academy-of-art-university/jobs/art-and-design-instructors-part-time?utm_source=api
+https://himalayas.app/companies/accelerated-digital-media-an-outerbox-company/jobs/seo-strategist-enterprise?utm_source=api
 https://himalayas.app/companies/accenture/jobs/health-industry-patient-access-experience-consultant?utm_source=api
 https://himalayas.app/companies/accenture/jobs/kinaxis-planning-solution-manager?utm_source=api
 https://himalayas.app/companies/accenture/jobs/senior-network-engineer
@@ -4831,6 +4894,7 @@ https://himalayas.app/companies/adnet-accountnet-inc/jobs/customer-care-represen
 https://himalayas.app/companies/adtalem-global-education/jobs/pediatric-nurse-practitioner-program-faculty
 https://himalayas.app/companies/advanced-radiology-services/jobs/physician-associate-body-ultrasound-pt-or-ft?utm_source=api
 https://himalayas.app/companies/adventist-health/jobs/sr-cancer-center-specialty-certified-coder-pd-remote
+https://himalayas.app/companies/adventures-by-sehlmeyer/jobs/remote-sales-manager?utm_source=api
 https://himalayas.app/companies/advertising-production-resources/jobs/general-interest-latam
 https://himalayas.app/companies/advision-development/jobs/seo-innovation-content-specialist-sports-igaming-focus
 https://himalayas.app/companies/aereach-strategic-partners/jobs/customer-success-associate
@@ -5160,6 +5224,7 @@ https://himalayas.app/companies/connectiverx/jobs/director-advanced-analytics-68
 https://himalayas.app/companies/connexr-solutions/jobs/adobe-data-sme?utm_source=api
 https://himalayas.app/companies/consilio-llc/jobs/senior-manager-advisory
 https://himalayas.app/companies/consultec-ti/jobs/java-quarkus-microservices-developer?utm_source=api
+https://himalayas.app/companies/contabilizei/jobs/tecnologia-especialista-de-tecnologia-full-stack-billing?utm_source=api
 https://himalayas.app/companies/contact-government-services/jobs/french-document-review-attorney-2688562237
 https://himalayas.app/companies/contactlink-solutions/jobs/korean-interpreter-remote-opportunity?utm_source=api
 https://himalayas.app/companies/contour-education/jobs/senior-system-administrator-it-infrastructure-and-security
@@ -5191,6 +5256,7 @@ https://himalayas.app/companies/crum-forster/jobs/director-underwriting-sharing-
 https://himalayas.app/companies/cryoport-systems/jobs/logistics-coordinator-contingent?utm_source=api
 https://himalayas.app/companies/csdisco/jobs/head-of-investor-relations?utm_source=api
 https://himalayas.app/companies/csg-inc/jobs/near-shore-sr-it-specialist-argentina-applicants-only?utm_source=api
+https://himalayas.app/companies/ctc/jobs/analista-de-zscaler-pleno?utm_source=api
 https://himalayas.app/companies/cube-care/jobs/b2b-lead-gen-specialist-full-remote-4979911628?utm_source=api
 https://himalayas.app/companies/cube-care/jobs/b2b-sales-rep-full-remote
 https://himalayas.app/companies/cube84/jobs/engagement-manager
@@ -5433,6 +5499,7 @@ https://himalayas.app/companies/global-jet-luxembourg/jobs/fo-g650-open-base-15-
 https://himalayas.app/companies/gofasti/jobs/1184-senior-data-engineer?utm_source=api
 https://himalayas.app/companies/gofluent/jobs/corporate-czech-and-english-trainer-2654354884
 https://himalayas.app/companies/gofluent/jobs/corporate-czech-trainer-1650472183
+https://himalayas.app/companies/gomaterials/jobs/estimator?utm_source=api
 https://himalayas.app/companies/gopro-consultancy-group-ltd/jobs/fullstack-developer-blockchain-environment-full-remote-9151719636
 https://himalayas.app/companies/gopro-consultancy-group-ltd/jobs/microsoft-power-bi-x2f-data-analytics-specialist-full-remote-2713126835
 https://himalayas.app/companies/gopro-consultancy-group-ltd/jobs/senior-full-stack-java-x2f-angular-developer-full-remote-9619699158
@@ -5462,9 +5529,11 @@ https://himalayas.app/companies/guidehouse/jobs/technical-project-manager-child-
 https://himalayas.app/companies/guidepoint-security-llc/jobs/senior-security-engineer-active-directory-remote-in-the-us?utm_source=api
 https://himalayas.app/companies/guideway-care/jobs/clinical-service-lead
 https://himalayas.app/companies/gusti-leder-gmbh/jobs/graphic-designer-remote
+https://himalayas.app/companies/hadley-designs/jobs/affiliate-influencer-growth-manager?utm_source=api
 https://himalayas.app/companies/hadley-designs/jobs/head-of-global-talent-acquisition
 https://himalayas.app/companies/haemonetics/jobs/senior-manager-medical-education
 https://himalayas.app/companies/hallford-travels/jobs/remote-travel-customer-support-specialist-8813024246?utm_source=api
+https://himalayas.app/companies/handshake/jobs/mechanical-engineer?utm_source=api
 https://himalayas.app/companies/harbor/jobs/care-coordinator-wood-county
 https://himalayas.app/companies/hard-rock-digital/jobs/designer-partnerships
 https://himalayas.app/companies/hard-rock-digital/jobs/manager-trading-vip-profiling
@@ -5763,6 +5832,7 @@ https://himalayas.app/companies/mattress-firm/jobs/real-estate-coordinator-ii-99
 https://himalayas.app/companies/maxana/jobs/zendesk-administrator-remote-latam?utm_source=api
 https://himalayas.app/companies/maxisiq/jobs/senior-data-scientist-analytical-lead-part-time-or-consultant?utm_source=api
 https://himalayas.app/companies/mayflower/jobs/brand-designer
+https://himalayas.app/companies/mbl-technologies-inc/jobs/senior-application-security-engineer?utm_source=api
 https://himalayas.app/companies/mckesson/jobs/senior-ehr-integration-specialist?utm_source=api
 https://himalayas.app/companies/medimpact-healthcare/jobs/account-manager-i-iii-1?utm_source=api
 https://himalayas.app/companies/medvidi/jobs/marketing-data-analyst-7697116710
@@ -5773,6 +5843,7 @@ https://himalayas.app/companies/mercor/jobs/adobe-premiere-video-editor?utm_sour
 https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-9425376481?utm_source=api
 https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-895484461?utm_source=api
 https://himalayas.app/companies/mercor/jobs/bengali-document-specialist-fully-remote-upto-12-hr-2778605051?utm_source=api
+https://himalayas.app/companies/mercor/jobs/cricket-analyst-ai-evaluator?utm_source=api
 https://himalayas.app/companies/mercor/jobs/data-privacy-legal-expert-ai-trainer?utm_source=api
 https://himalayas.app/companies/mercor/jobs/diagnostic-radiologist-ai-trainer?utm_source=api
 https://himalayas.app/companies/mercor/jobs/electrical-engineer-fully-remote-upto-70-hr-1004559910
@@ -5901,6 +5972,7 @@ https://himalayas.app/companies/moniepoint/jobs/principal-mobile-engineer-pos-te
 https://himalayas.app/companies/monterail/jobs/monterail-tech-network
 https://himalayas.app/companies/monzo/jobs/techops-platform-specialist?utm_source=api
 https://himalayas.app/companies/moonlite/jobs/senior-software-engineer-platform-infrastructure-2130760459
+https://himalayas.app/companies/morgan-business-consulting/jobs/cyber-security-analyst-dpae-maritime-m-s-fo?utm_source=api
 https://himalayas.app/companies/morgan-pinnacle-group/jobs/full-stack-product-engineer?utm_source=api
 https://himalayas.app/companies/mortgage-connect/jobs/reo-closing-coordinator?utm_source=api
 https://himalayas.app/companies/motorola-solutions/jobs/international-sales-engineer-for-ukraine-poland-offsite
@@ -5929,6 +6001,7 @@ https://himalayas.app/companies/national-seating-mobility/jobs/funding-specialis
 https://himalayas.app/companies/national-university/jobs/part-time-faculty-electrical-and-computer-engineering?utm_source=api
 https://himalayas.app/companies/nationswell/jobs/director-member-success
 https://himalayas.app/companies/nationwide/jobs/consultant-program-underwriting-e-s-specialty-workers-compensation-3760135599
+https://himalayas.app/companies/natulim/jobs/international-retention-manager-dtc?utm_source=api
 https://himalayas.app/companies/nava/jobs/product-management-resume-drop-off?utm_source=api
 https://himalayas.app/companies/navista/jobs/coordinator-credentialing?utm_source=api
 https://himalayas.app/companies/navitus-health-solutions/jobs/analyst-it-governance-8710484456
@@ -6035,6 +6108,7 @@ https://himalayas.app/companies/oscar/jobs/senior-director-member-and-provider-s
 https://himalayas.app/companies/otis-elevator-co/jobs/north-america-field-office-technology-lead?utm_source=api
 https://himalayas.app/companies/ourassistants/jobs/full-stack-frontend-engineer-5674324754
 https://himalayas.app/companies/outreach-frog/jobs/seo-specialist?utm_source=api
+https://himalayas.app/companies/outsera/jobs/qa-automacao-cypress-playwright-senior-remoto?utm_source=api
 https://himalayas.app/companies/outsourcedin/jobs/customer-service-transport-coordinator?utm_source=api
 https://himalayas.app/companies/overture-rede/jobs/sharepoint-developer
 https://himalayas.app/companies/ox-security/jobs/sales-development-representative-iberia-italy?utm_source=api
@@ -6055,10 +6129,12 @@ https://himalayas.app/companies/partner-one-capital/jobs/solutions-principal
 https://himalayas.app/companies/partnerize/jobs/lead-database-administrator-5138256750?utm_source=api
 https://himalayas.app/companies/patriot-software/jobs/qa-analyst-ii
 https://himalayas.app/companies/patrique-mercier-recruitment-es/jobs/dutch-speaking-jobs-in-greece-fully-paid-relocation-and-free-accommodation
+https://himalayas.app/companies/pavago/jobs/customer-sales-representative?utm_source=api
 https://himalayas.app/companies/pavago/jobs/demand-generation-manager-b2b-pipeline-hubspot-lead-generation-8954724858?utm_source=api
 https://himalayas.app/companies/pavago/jobs/digital-marketing-manager-7393880334
 https://himalayas.app/companies/pavago/jobs/full-stack-ai-engineer-9332382
 https://himalayas.app/companies/pavago/jobs/ppc-specialist-8131462035
+https://himalayas.app/companies/pavago/jobs/sales-manager-remote-9077933068?utm_source=api
 https://himalayas.app/companies/pavago/jobs/senior-network-engineer-aruba-wireless-isp-wisp-exposure?utm_source=api
 https://himalayas.app/companies/pavago/jobs/seo-digital-marketing-specialist-8756819081?utm_source=api
 https://himalayas.app/companies/pax-labs/jobs/director-product-marketing
@@ -6092,6 +6168,7 @@ https://himalayas.app/companies/pol-3m-poland-employer/jobs/business-development
 https://himalayas.app/companies/pontoonglobal/jobs/sap-btp-mobile-development-kit-mdk
 https://himalayas.app/companies/positive-generation-in-christ/jobs/certified-peer-support-specialists-cpss
 https://himalayas.app/companies/power-digital-marketing/jobs/associate-audience-analyst-9648940405?utm_source=api
+https://himalayas.app/companies/power-takeoff/jobs/energy-modeling-technical-lead?utm_source=api
 https://himalayas.app/companies/powerprozesse/jobs/remote-assistenz-m-w-d-fur-allgemeine-burotatigkeiten-deutsch-fliessend?utm_source=api
 https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/azure-devops-engineer-1268829661
 https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/big-data-developer
@@ -6269,6 +6346,7 @@ https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f37
 https://himalayas.app/companies/sigma/jobs/thai-linguistic-projects
 https://himalayas.app/companies/signalmash/jobs/cpaas-support-product-manager
 https://himalayas.app/companies/significance/jobs/data-scientist-navy
+https://himalayas.app/companies/siigo/jobs/digital-transformation-y-automation-analyst?utm_source=api
 https://himalayas.app/companies/simple-software-solutions-group/jobs/sr-sap-mro-functional-consultant-a-d-remote?utm_source=api
 https://himalayas.app/companies/sittercity/jobs/manager-analytics?utm_source=api
 https://himalayas.app/companies/skillsoft/jobs/svp-north-america-sales?utm_source=api
@@ -6369,6 +6447,7 @@ https://himalayas.app/companies/systimmune/jobs/arisg-pv-systems-database-admini
 https://himalayas.app/companies/szczerba-solutions/jobs/vertriebsmitarbeiter-high-ticket-sales-100-remote-771228302
 https://himalayas.app/companies/t-mobile/jobs/account-executive-smb-sales-santa-barbara-to-santa-maria
 https://himalayas.app/companies/tailscale/jobs/backend-engineer-control-plane-7135811297
+https://himalayas.app/companies/tailscale/jobs/director-of-people-operations-systems-governance?utm_source=api
 https://himalayas.app/companies/talan/jobs/data-engineer?utm_source=api
 https://himalayas.app/companies/talan/jobs/senior-agentic-ai-developer-microsoft-copilot-studio-7200041013?utm_source=api
 https://himalayas.app/companies/talent-4-0-bvba/jobs/senior-java-architect-full-remote-contractor?utm_source=api
@@ -6379,6 +6458,7 @@ https://himalayas.app/companies/talent-titans-pte-ltd/jobs/senior-procurement-ex
 https://himalayas.app/companies/talentport/jobs/social-media-customer-service-specialist-contract?utm_source=api
 https://himalayas.app/companies/tameson/jobs/head-of-technical-content-5338348631?utm_source=api
 https://himalayas.app/companies/tandem-diabetes-care/jobs/sr-marketing-technology-strategist?utm_source=api
+https://himalayas.app/companies/tarlogic-security-s-l/jobs/unete-al-equipo-trabaja-en-talogic?utm_source=api
 https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-net-developer-remote-philippines-only
 https://himalayas.app/companies/tasq-staffing-solutions/jobs/technical-writer-wfh-philippines
 https://himalayas.app/companies/taubman-financial-management/jobs/life-and-annuity-insurance-sales-agent?utm_source=api
@@ -6516,6 +6596,7 @@ https://himalayas.app/companies/ux-woman/jobs/fashion-design-to-ux-design-career
 https://himalayas.app/companies/ux-woman/jobs/sales-to-ux-design-career-changer-9565597073
 https://himalayas.app/companies/v-tal-o-futuro-passa-por-aqui/jobs/desenvolvedor-pleno?utm_source=api
 https://himalayas.app/companies/v4-company/jobs/account-manager-pleno-v4-lencina-oliveira-co?utm_source=api
+https://himalayas.app/companies/v4-company/jobs/designer-pleno-v4-abel-co-r?utm_source=api
 https://himalayas.app/companies/v4-company/jobs/executivo-de-vendas-closer-pleno-v4-andrade-e-oliveira-co?utm_source=api
 https://himalayas.app/companies/vailresortscareers/jobs/epic-ascent-manager-remote-remote-us
 https://himalayas.app/companies/valce-talent-solutions/jobs/frontend-developer-react-js-contractor-20-hrs-week-40-hr
@@ -6553,6 +6634,7 @@ https://himalayas.app/companies/vivo-gaming/jobs/technical-support-agents-level-
 https://himalayas.app/companies/vocal-media/jobs/meme-creator
 https://himalayas.app/companies/voith-group/jobs/sales-representative-mid-south-remote-wisconsin-us-3633221789
 https://himalayas.app/companies/voithru/jobs/web-5310242208
+https://himalayas.app/companies/volis-ai/jobs/lead-software-engineer-brazil?utm_source=api
 https://himalayas.app/companies/vrinda-international/jobs/opentext-vim-ic4s-ocr-functional-analyst
 https://himalayas.app/companies/vrinda-international/jobs/strategic-project-lead-software-engineering
 https://himalayas.app/companies/vsp-vision/jobs/business-operations-advisor
@@ -6705,7 +6787,9 @@ https://remotefirstjobs.com/companies/20four7va/jobs/cpt11778-real-estate-operat
 https://remotefirstjobs.com/companies/20four7va/jobs/cpt11785-graphic-design-website-social-media-virtual-assistant-888728
 https://remotefirstjobs.com/companies/20four7va/jobs/cpt11811-social-media-video-content-virtual-assistant-888714
 https://remotefirstjobs.com/companies/20four7va/jobs/cpt11818-logistics-operations-driver-support-virtual-assistant-889500
+https://remotefirstjobs.com/companies/20four7va/jobs/cpt11829-partnership-outreach-business-development-virtual-assistant-893770
 https://remotefirstjobs.com/companies/20four7va/jobs/cpt11835-product-video-editing-amazon-content-virtual-assistant-889499
+https://remotefirstjobs.com/companies/20four7va/jobs/jcpt11838-quality-assurance-confirming-virtual-assistant-893772
 https://remotefirstjobs.com/companies/20four7va/jobs/tcpt11580-gohighlevel-automation-funnel-virtual-assistant-866042
 https://remotefirstjobs.com/companies/20four7va/jobs/tcpt11612-technical-executive-assistant-870906
 https://remotefirstjobs.com/companies/20four7va/jobs/tcpt11654-kajabi-website-development-automation-virtual-assistant-873622
@@ -6747,8 +6831,12 @@ https://remotefirstjobs.com/companies/ab-inbev/jobs/ai-engineer-868738
 https://remotefirstjobs.com/companies/ab-inbev/jobs/data-product-manager-873811
 https://remotefirstjobs.com/companies/ab-inbev/jobs/intermediate-java-developer-869257
 https://remotefirstjobs.com/companies/ab-inbev/jobs/senior-backend-developer-880970
+https://remotefirstjobs.com/companies/abbvie/jobs/associate-director-statistics-aesthetics-hybrid-893931
 https://remotefirstjobs.com/companies/abbvie/jobs/manager-data-ai-acceleration-hybrid-870422
 https://remotefirstjobs.com/companies/abbvie/jobs/manager-exploratory-analysis-hybrid-865531
+https://remotefirstjobs.com/companies/abbvie/jobs/manager-statistics-immunology-hybrid-893940
+https://remotefirstjobs.com/companies/abbvie/jobs/manager-statistics-immunology-hybrid-893942
+https://remotefirstjobs.com/companies/abbvie/jobs/manager-statistics-immunology-hybrid-893944
 https://remotefirstjobs.com/companies/abbvie/jobs/senior-administrative-assistant-pcs-868025
 https://remotefirstjobs.com/companies/abbvie/jobs/senior-associate-regulatory-affairs-submission-management-hybrid-874475
 https://remotefirstjobs.com/companies/abbvie/jobs/senior-associate-regulatory-affairs-submission-management-hybrid-874480
@@ -6765,6 +6853,7 @@ https://remotefirstjobs.com/companies/abbvie/jobs/senior-research-statistician-s
 https://remotefirstjobs.com/companies/abbvie/jobs/senior-research-statistician-statistical-innovation-hybrid-875033
 https://remotefirstjobs.com/companies/abbvie/jobs/senior-research-statistician-statistical-innovation-hybrid-880708
 https://remotefirstjobs.com/companies/abbvie/jobs/senior-research-statistician-statistical-innovation-hybrid-880711
+https://remotefirstjobs.com/companies/abbvie/jobs/solutions-specialist-ii-893938
 https://remotefirstjobs.com/companies/abbvie/jobs/sr-principal-engineer-process-hybrid-880713
 https://remotefirstjobs.com/companies/abc-legal-services/jobs/docketlysenior-fullcycle-recruiter-attorneys-878257
 https://remotefirstjobs.com/companies/abc-legal-services/jobs/senior-fullcycle-recruiter-attorneys-864098
@@ -7033,6 +7122,7 @@ https://remotefirstjobs.com/companies/airbnb/jobs/software-engineer-payments-874
 https://remotefirstjobs.com/companies/airbnb/jobs/software-engineer-payments-876985
 https://remotefirstjobs.com/companies/airbnb/jobs/software-engineer-profile-community-android-882724
 https://remotefirstjobs.com/companies/airbnb/jobs/software-engineer-profile-community-web-882717
+https://remotefirstjobs.com/companies/airbnb/jobs/staff-ios-engineer-app-foundation-893950
 https://remotefirstjobs.com/companies/airdna/jobs/field-sales-executive-adapt-asiapacific-868039
 https://remotefirstjobs.com/companies/airdna/jobs/field-sales-executive-adapt-latam-868045
 https://remotefirstjobs.com/companies/airdna/jobs/field-sales-executive-adapt-us-868038
@@ -7122,6 +7212,7 @@ https://remotefirstjobs.com/companies/alphasense/jobs/staff-qe-873343
 https://remotefirstjobs.com/companies/alphasense/jobs/staff-software-engineer-865137
 https://remotefirstjobs.com/companies/alphasense/jobs/staff-software-engineer-869213
 https://remotefirstjobs.com/companies/alten-mexico/jobs/2033-software-quality-issue-convergence-887760
+https://remotefirstjobs.com/companies/alten-technology-usa/jobs/sr-electrical-integration-engineer-lv-batteries-893974
 https://remotefirstjobs.com/companies/alten-technology-usa/jobs/sr-electronic-dfmea-engineer-870877
 https://remotefirstjobs.com/companies/alu/jobs/wcnalu-curriculum-development-intern-867216
 https://remotefirstjobs.com/companies/amity/jobs/software-engineer-nodejs-vuejs-889330
@@ -7232,6 +7323,7 @@ https://remotefirstjobs.com/companies/assystem/jobs/project-support-administrato
 https://remotefirstjobs.com/companies/ast-spacemobile/jobs/ai-saas-product-manager-871242
 https://remotefirstjobs.com/companies/ast-spacemobile/jobs/senior-commercial-attorney-881497
 https://remotefirstjobs.com/companies/astra-finance/jobs/backend-engineer-873893
+https://remotefirstjobs.com/companies/astronomer/jobs/documentation-engineer-893751
 https://remotefirstjobs.com/companies/astronomer/jobs/regional-sales-director-southwestern-us-886765
 https://remotefirstjobs.com/companies/astronomer/jobs/senior-director-ecosystem-strategy-and-programs-886764
 https://remotefirstjobs.com/companies/atimi-software/jobs/full-stack-ai-developer-879966
@@ -7265,6 +7357,7 @@ https://remotefirstjobs.com/companies/avery-dennison-label-and-packaging-materia
 https://remotefirstjobs.com/companies/avery-dennison-label-and-packaging-materials/jobs/media-measurement-analyst-882220
 https://remotefirstjobs.com/companies/avery-dennison-label-and-packaging-materials/jobs/software-engineer-ii-hybrid-2xweek-879602
 https://remotefirstjobs.com/companies/avery-dennison-label-and-packaging-materials/jobs/technical-setup-specialist-864144
+https://remotefirstjobs.com/companies/avetta/jobs/account-executive-enterprise-saas-sales-west-region-893928
 https://remotefirstjobs.com/companies/avetta/jobs/agile-project-manager-874846
 https://remotefirstjobs.com/companies/avetta/jobs/senior-salesforce-architect-879990
 https://remotefirstjobs.com/companies/avetta/jobs/supplier-success-professional-b2b-customer-support-frenchenglish-874841
@@ -7602,6 +7695,8 @@ https://remotefirstjobs.com/companies/bridgebio/jobs/managersr-manager-scientifi
 https://remotefirstjobs.com/companies/brilliant-corners/jobs/it-operations-and-security-manager-886816
 https://remotefirstjobs.com/companies/brilliant/jobs/account-executive-864068
 https://remotefirstjobs.com/companies/brilliant/jobs/senior-account-executive-864069
+https://remotefirstjobs.com/companies/brillio/jobs/intern-r01574609-893798
+https://remotefirstjobs.com/companies/brillio/jobs/senior-ai-engineer-r01574608-893796
 https://remotefirstjobs.com/companies/brinqa/jobs/account-manager-863081
 https://remotefirstjobs.com/companies/bromcom/jobs/compliance-officer-867223
 https://remotefirstjobs.com/companies/bromcom/jobs/net-fullstack-developer-865499
@@ -7858,6 +7953,7 @@ https://remotefirstjobs.com/companies/civica-us/jobs/resource-manager-884629
 https://remotefirstjobs.com/companies/civica-us/jobs/resource-manager-lead-884633
 https://remotefirstjobs.com/companies/civica-us/jobs/rtls-business-analyst-871634
 https://remotefirstjobs.com/companies/civica-us/jobs/senior-site-reliability-engineer-887800
+https://remotefirstjobs.com/companies/civil-and-structural-engineer-media/jobs/digital-workplace-engineer-893842
 https://remotefirstjobs.com/companies/civil-and-structural-engineer-media/jobs/engineering-lead-erp-services-864174
 https://remotefirstjobs.com/companies/civil-and-structural-engineer-media/jobs/engineering-lead-erp-services-871525
 https://remotefirstjobs.com/companies/civil-and-structural-engineer-media/jobs/technical-lead-864694
@@ -8089,6 +8185,8 @@ https://remotefirstjobs.com/companies/clover-health/jobs/lead-medical-director-u
 https://remotefirstjobs.com/companies/clover-health/jobs/member-engagement-manager-874754
 https://remotefirstjobs.com/companies/clover-health/jobs/mso-operations-associate-867339
 https://remotefirstjobs.com/companies/clover-health/jobs/payment-integrity-analyst-869109
+https://remotefirstjobs.com/companies/clover-health/jobs/registered-nurse-rn-home-health-utilization-management-893790
+https://remotefirstjobs.com/companies/clover-health/jobs/registered-nurse-rn-medicare-quality-assurance-reviewer-893792
 https://remotefirstjobs.com/companies/clover-health/jobs/senior-manager-ux-design-866845
 https://remotefirstjobs.com/companies/clover-health/jobs/senior-software-developer-agentic-ai-canada-887457
 https://remotefirstjobs.com/companies/clover-health/jobs/senior-software-engineer-agentic-ai-887456
@@ -8098,6 +8196,8 @@ https://remotefirstjobs.com/companies/clover-health/jobs/technical-chief-of-staf
 https://remotefirstjobs.com/companies/clover-health/jobs/vice-president-operations-874757
 https://remotefirstjobs.com/companies/cmb/jobs/product-manager-ai-solutions-869131
 https://remotefirstjobs.com/companies/cmg/jobs/senior-frontend-engineer-analytics-product-lead-880841
+https://remotefirstjobs.com/companies/coalition-inc/jobs/senior-software-engineer-scanning-engine-893813
+https://remotefirstjobs.com/companies/coalition-inc/jobs/senior-software-engineer-scanning-engine-893815
 https://remotefirstjobs.com/companies/cobalt/jobs/senior-technical-product-manager-872144
 https://remotefirstjobs.com/companies/cobalt/jobs/staff-ai-engineer-875942
 https://remotefirstjobs.com/companies/cockroach-labs/jobs/escalation-engineer-882702
@@ -8239,6 +8339,7 @@ https://remotefirstjobs.com/companies/commercetools/jobs/senior-ai-search-engine
 https://remotefirstjobs.com/companies/commercetools/jobs/senior-ai-search-engineer-863944
 https://remotefirstjobs.com/companies/commercetools/jobs/senior-ai-search-engineermfx-863940
 https://remotefirstjobs.com/companies/commercetools/jobs/senior-ai-search-engineermfx-863945
+https://remotefirstjobs.com/companies/commercetools/jobs/senior-director-demand-generation-893749
 https://remotefirstjobs.com/companies/commercetools/jobs/senior-named-account-executive-874202
 https://remotefirstjobs.com/companies/common-app/jobs/data-visualization-storyteller-us-based-remote-opportunity-875729
 https://remotefirstjobs.com/companies/commonwealth-fusion-systems/jobs/staff-mechanical-engineer-remote-maintenance-863180
@@ -8248,6 +8349,7 @@ https://remotefirstjobs.com/companies/concentric-corporation/jobs/account-manage
 https://remotefirstjobs.com/companies/connectwise/jobs/director-marketing-operations-872908
 https://remotefirstjobs.com/companies/connectwise/jobs/director-procurement-883684
 https://remotefirstjobs.com/companies/connectwise/jobs/director-product-management-865004
+https://remotefirstjobs.com/companies/connectwise/jobs/manager-partner-success-893841
 https://remotefirstjobs.com/companies/connectwise/jobs/partner-success-manager-i-872414
 https://remotefirstjobs.com/companies/connectwise/jobs/product-manager-878176
 https://remotefirstjobs.com/companies/connectwise/jobs/product-marketing-manager-865003
@@ -8281,6 +8383,8 @@ https://remotefirstjobs.com/companies/cookunity/jobs/senior-full-stack-software-
 https://remotefirstjobs.com/companies/coolgames/jobs/qa-lead-hybrid-full-time-865150
 https://remotefirstjobs.com/companies/coperniq-inc/jobs/founding-bdr-865557
 https://remotefirstjobs.com/companies/correlation-one/jobs/program-manager-890240
+https://remotefirstjobs.com/companies/costello-medical/jobs/health-economics-internship-893732
+https://remotefirstjobs.com/companies/costello-medical/jobs/video-producer-893739
 https://remotefirstjobs.com/companies/cosuno/jobs/senior-talent-acquisition-manager-tech-fmd-876872
 https://remotefirstjobs.com/companies/coupa-software/jobs/lead-software-engineer-11950-877413
 https://remotefirstjobs.com/companies/coveo/jobs/strategic-account-manager-anz-891521
@@ -8356,12 +8460,14 @@ https://remotefirstjobs.com/companies/dacodes/jobs/senior-drupal-engineer-englis
 https://remotefirstjobs.com/companies/dandy/jobs/vp-global-controller-875621
 https://remotefirstjobs.com/companies/darkroom/jobs/fullstack-engineer-879606
 https://remotefirstjobs.com/companies/databento/jobs/site-reliability-engineer-867734
+https://remotefirstjobs.com/companies/databricks/jobs/associate-forward-deployed-engineer-fde-893793
 https://remotefirstjobs.com/companies/databricks/jobs/delivery-solutions-architect-public-sector-defense-industrial-base-873356
 https://remotefirstjobs.com/companies/databricks/jobs/delivery-solutions-architect-public-sector-doj-873365
 https://remotefirstjobs.com/companies/databricks/jobs/delivery-solutions-architect-public-sector-dow-dhs-intelligence-community-873374
 https://remotefirstjobs.com/companies/databricks/jobs/delivery-solutions-architect-public-sector-federal-873354
 https://remotefirstjobs.com/companies/databricks/jobs/delivery-solutions-architect-public-sector-sled-873355
 https://remotefirstjobs.com/companies/databricks/jobs/enterprise-hunter-account-executive-fsi-dib-884757
+https://remotefirstjobs.com/companies/databricks/jobs/forward-deployed-engineer-893791
 https://remotefirstjobs.com/companies/databricks/jobs/forward-deployed-engineer-fde-l4-873357
 https://remotefirstjobs.com/companies/databricks/jobs/named-core-account-executive-876555
 https://remotefirstjobs.com/companies/databricks/jobs/senior-forward-deployed-engineer-sr-fde-l5-873372
@@ -8533,6 +8639,7 @@ https://remotefirstjobs.com/companies/donorbox/jobs/senior-manager-business-inte
 https://remotefirstjobs.com/companies/donorbox/jobs/senior-product-designer-866803
 https://remotefirstjobs.com/companies/donorbox/jobs/seo-content-specialist-883131
 https://remotefirstjobs.com/companies/donorbox/jobs/support-trainer-870366
+https://remotefirstjobs.com/companies/donorschoose/jobs/staff-cloud-devops-engineer-893849
 https://remotefirstjobs.com/companies/donorschoose/jobs/strategic-finance-director-862873
 https://remotefirstjobs.com/companies/doppel/jobs/product-security-865466
 https://remotefirstjobs.com/companies/doppler/jobs/head-of-sales-878322
@@ -8582,6 +8689,7 @@ https://remotefirstjobs.com/companies/dvt/jobs/senior-ios-developer-hybrid-jhb-8
 https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/account-manager-marketsmart-877367
 https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/manager-client-success-871862
 https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/regional-sales-manager-michiganindiana-882396
+https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/regional-sales-manager-scnc-893786
 https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/regional-sales-manager-tnkywv-878345
 https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/regional-sales-manager-vamdde-880073
 https://remotefirstjobs.com/companies/dynatron-software-inc/jobs/sr-director-revenue-operations-871327
@@ -8701,6 +8809,7 @@ https://remotefirstjobs.com/companies/equinox/jobs/security-platform-engineer-ny
 https://remotefirstjobs.com/companies/equinox/jobs/security-platform-engineer-nyc-based-889449
 https://remotefirstjobs.com/companies/equipmentshare/jobs/embedded-hardware-engineer-iii-872811
 https://remotefirstjobs.com/companies/equipmentshare/jobs/embedded-hardware-engineer-iii-881484
+https://remotefirstjobs.com/companies/equipmentshare/jobs/financial-systems-project-coordinator-893754
 https://remotefirstjobs.com/companies/equipmentshare/jobs/government-contract-administrative-assistant-881481
 https://remotefirstjobs.com/companies/equus-software/jobs/associate-business-analyst-client-success-865153
 https://remotefirstjobs.com/companies/eqvilent/jobs/fpga-developer-875065
@@ -8712,6 +8821,7 @@ https://remotefirstjobs.com/companies/eqvilent/jobs/uda-developer-875047
 https://remotefirstjobs.com/companies/erg/jobs/entrylevel-occupational-safety-and-health-data-analyst-863480
 https://remotefirstjobs.com/companies/erp-suites/jobs/jd-edwards-homebuilder-solution-architect-867274
 https://remotefirstjobs.com/companies/erp-suites/jobs/jd-edwards-technical-functional-solution-architect-883068
+https://remotefirstjobs.com/companies/erp-suites/jobs/jd-edwards-technofunctional-solution-architect-893731
 https://remotefirstjobs.com/companies/erp-suites/jobs/senior-jde-distribution-consultant-867277
 https://remotefirstjobs.com/companies/erp-suites/jobs/solution-architect-jd-edwards-homebuilder-865817
 https://remotefirstjobs.com/companies/erp-suites/jobs/solution-architect-jde-865818
@@ -8759,6 +8869,7 @@ https://remotefirstjobs.com/companies/eversana/jobs/sr-training-manager-pharmace
 https://remotefirstjobs.com/companies/eversana/jobs/virtual-field-representative-remote-878564
 https://remotefirstjobs.com/companies/eversana/jobs/virtual-sales-representative-neurology-remote-865699
 https://remotefirstjobs.com/companies/eversana/jobs/virtual-sales-representative-neurology-remote-879967
+https://remotefirstjobs.com/companies/eversana/jobs/virtual-sales-representative-sleep-remote-893905
 https://remotefirstjobs.com/companies/evertz/jobs/senior-ai-engineer-863227
 https://remotefirstjobs.com/companies/evidence-based-associates/jobs/senior-product-marketing-manager-867594
 https://remotefirstjobs.com/companies/evolutioniq/jobs/contract-technical-recruiter-ai-insurance-saas-872827
@@ -8778,6 +8889,7 @@ https://remotefirstjobs.com/companies/excella/jobs/senior-ux-designer-880584
 https://remotefirstjobs.com/companies/expel/jobs/implementation-engineer-876964
 https://remotefirstjobs.com/companies/experian/jobs/bilingual-spanish-customer-support-specialist-889248
 https://remotefirstjobs.com/companies/experian/jobs/billing-supervisor-867557
+https://remotefirstjobs.com/companies/experian/jobs/director-agentic-ai-credit-risk-analytics-893969
 https://remotefirstjobs.com/companies/experian/jobs/director-of-application-security-887737
 https://remotefirstjobs.com/companies/experian/jobs/full-stack-software-engineer-hybrid-864769
 https://remotefirstjobs.com/companies/experian/jobs/head-of-ai-enablement-technology-productivity-890648
@@ -9038,6 +9150,7 @@ https://remotefirstjobs.com/companies/freshworks/jobs/technical-curriculum-devel
 https://remotefirstjobs.com/companies/freshworks/jobs/technical-curriculum-developer-884832
 https://remotefirstjobs.com/companies/friends-from-the-city-friends/jobs/senior-frontend-developer-885653
 https://remotefirstjobs.com/companies/from-day-one/jobs/event-production-client-success-manager-885808
+https://remotefirstjobs.com/companies/fsi/jobs/marketing-manager-893779
 https://remotefirstjobs.com/companies/fsi/jobs/sales-development-representative-890510
 https://remotefirstjobs.com/companies/fullscript/jobs/staff-engineer-enterprise-systems-878170
 https://remotefirstjobs.com/companies/fundraise-up/jobs/account-executive-education-vertical-863390
@@ -9420,9 +9533,13 @@ https://remotefirstjobs.com/companies/healthie/jobs/staff-engineer-new-products-
 https://remotefirstjobs.com/companies/heartbeat-health/jobs/technology-solutions-analystest-874749
 https://remotefirstjobs.com/companies/hellofresh/jobs/data-engineer-868138
 https://remotefirstjobs.com/companies/hellofresh/jobs/it-operations-engineer-881513
+https://remotefirstjobs.com/companies/hellofresh/jobs/people-technology-senior-integrations-specialist-all-genders-893766
+https://remotefirstjobs.com/companies/hellofresh/jobs/senior-analytics-engineer-893768
+https://remotefirstjobs.com/companies/hellofresh/jobs/senior-analytics-engineer-mfx-893782
 https://remotefirstjobs.com/companies/hellofresh/jobs/senior-backend-product-engineer-consumer-882376
 https://remotefirstjobs.com/companies/hellofresh/jobs/senior-backend-product-engineer-menu-operations-877121
 https://remotefirstjobs.com/companies/hellofresh/jobs/senior-frontend-developer-react-native-865387
+https://remotefirstjobs.com/companies/hellofresh/jobs/senior-frontend-product-engineer-good-chop-all-genders-893784
 https://remotefirstjobs.com/companies/hellofresh/jobs/senior-product-analyst-consumer-analytics-fmx-877126
 https://remotefirstjobs.com/companies/hellofresh/jobs/software-engineer-marketing-automation-all-genders-874901
 https://remotefirstjobs.com/companies/hellofresh/jobs/staff-machine-learning-engineer-adtech-882010
@@ -9722,6 +9839,7 @@ https://remotefirstjobs.com/companies/iq-eq/jobs/digital-ai-product-analyst-8932
 https://remotefirstjobs.com/companies/iq-eq/jobs/senior-associate-international-tax-alternative-assets-891481
 https://remotefirstjobs.com/companies/iq-eq/jobs/senior-associate-international-tax-alternative-assets-891484
 https://remotefirstjobs.com/companies/iq-eq/jobs/senior-data-engineer-889394
+https://remotefirstjobs.com/companies/islacare/jobs/senior-backend-engineer-nodejs-gcp-893743
 https://remotefirstjobs.com/companies/ispottv/jobs/associate-data-analyst-873138
 https://remotefirstjobs.com/companies/ithaka/jobs/lead-software-engineer-platform-engineering-874882
 https://remotefirstjobs.com/companies/ithaka/jobs/platform-security-engineer-874889
@@ -9773,6 +9891,7 @@ https://remotefirstjobs.com/companies/jeeves/jobs/key-account-manager-887940
 https://remotefirstjobs.com/companies/jeeves/jobs/senior-enterprise-account-executive-887248
 https://remotefirstjobs.com/companies/jeffreym-consulting/jobs/forward-deployed-engineer-886675
 https://remotefirstjobs.com/companies/jibble/jobs/sales-development-representative-usca-889850
+https://remotefirstjobs.com/companies/jibble/jobs/site-reliability-engineer-devops-893803
 https://remotefirstjobs.com/companies/job-mobz/jobs/corporate-accountant-remote-870483
 https://remotefirstjobs.com/companies/job-mobz/jobs/corporate-development-associate-885656
 https://remotefirstjobs.com/companies/job-mobz/jobs/senior-corporate-accountant-remote-875650
@@ -10064,6 +10183,7 @@ https://remotefirstjobs.com/companies/luxury-presence/jobs/senior-devops-enginee
 https://remotefirstjobs.com/companies/luxury-presence/jobs/tech-lead-manager-mid-market-celebrity-latam-remote-883752
 https://remotefirstjobs.com/companies/luzmo/jobs/sales-manager-869141
 https://remotefirstjobs.com/companies/lyft/jobs/associate-producer-manifold-873625
+https://remotefirstjobs.com/companies/lyft/jobs/autonomous-vehicle-technician-training-manager-893890
 https://remotefirstjobs.com/companies/lyft/jobs/senior-director-infrastructure-engineering-887252
 https://remotefirstjobs.com/companies/m-and-s-consulting/jobs/logicmonitor-developer-consultant-877519
 https://remotefirstjobs.com/companies/m-and-s-consulting/jobs/marketing-cloud-next-technical-architect-874896
@@ -10392,6 +10512,7 @@ https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-89
 https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-890329
 https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-890331
 https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-890335
+https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-893953
 https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-presales-871130
 https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-presales-875059
 https://remotefirstjobs.com/companies/mongodb/jobs/senior-solutions-architect-presales-879925
@@ -10601,6 +10722,8 @@ https://remotefirstjobs.com/companies/nagarro/jobs/ai-agent-platform-engineer-87
 https://remotefirstjobs.com/companies/nagarro/jobs/ai-agent-platform-engineer-877366
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-director-sap-architect-manufacturing-890421
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-director-sap-architect-manufacturing-890426
+https://remotefirstjobs.com/companies/nagarro/jobs/associate-distinguished-engineer-sap-solution-architect-manufacturing-893846
+https://remotefirstjobs.com/companies/nagarro/jobs/associate-distinguished-engineer-sap-solution-architect-manufacturing-893847
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-distinguished-engineer-solution-architect-genai-rag-agentic-ai-cloud-data-architecture-integration-architecture-870538
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-distinguished-engineer-technology-architect-automotive-data-architecture-generative-ai-integration-cloud-878485
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-engineer-digital-insights-863154
@@ -10612,6 +10735,7 @@ https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-872593
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-872606
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-873035
+https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-cloud-network-architect-893853
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-cpq-865208
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-crm-salesforce-874725
 https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-treasury-banking-875811
@@ -10660,6 +10784,8 @@ https://remotefirstjobs.com/companies/nagarro/jobs/sap-ps-consultant-with-german
 https://remotefirstjobs.com/companies/nagarro/jobs/sap-senior-pp-consultant-discrete-manufacturing-mfd-867295
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-application-support-engineer-plm-integration-mfd-887908
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-aws-cloud-architect-mfd-890425
+https://remotefirstjobs.com/companies/nagarro/jobs/senior-backend-developer-go-893845
+https://remotefirstjobs.com/companies/nagarro/jobs/senior-backend-developer-go-893852
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-cloud-architect-aws-890026
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-consultant-sap-digital-adoption-enablement-mwd-867285
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-data-engineer-887909
@@ -10699,6 +10825,8 @@ https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-867291
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-872603
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-873045
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-881546
+https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-893848
+https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-893850
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-aem-developer-889465
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-erp-872639
 https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-engineer-genai-saas-solution-887912
@@ -10768,7 +10896,9 @@ https://remotefirstjobs.com/companies/natera/jobs/manager-software-engineering-8
 https://remotefirstjobs.com/companies/natera/jobs/medical-records-operations-support-882391
 https://remotefirstjobs.com/companies/natera/jobs/medical-science-liaison-rare-disease-872577
 https://remotefirstjobs.com/companies/natera/jobs/mgr-inside-sales-880049
+https://remotefirstjobs.com/companies/natera/jobs/mgr-patient-success-893821
 https://remotefirstjobs.com/companies/natera/jobs/patient-coordinator-879009
+https://remotefirstjobs.com/companies/natera/jobs/patient-coordinator-893819
 https://remotefirstjobs.com/companies/natera/jobs/phlebotomist-test-coordinator-maywood-il-888620
 https://remotefirstjobs.com/companies/natera/jobs/principal-software-engineer-in-test-888613
 https://remotefirstjobs.com/companies/natera/jobs/regulatory-affairs-advisor-867913
@@ -10782,6 +10912,7 @@ https://remotefirstjobs.com/companies/natera/jobs/senior-manager-software-engine
 https://remotefirstjobs.com/companies/natera/jobs/senior-product-manager-clinicalai-realworld-data-rwd-880592
 https://remotefirstjobs.com/companies/natera/jobs/senior-software-engineer-lims-865400
 https://remotefirstjobs.com/companies/natera/jobs/senior-software-engineer-portal-application-876103
+https://remotefirstjobs.com/companies/natera/jobs/senior-software-engineer-test-automation-893823
 https://remotefirstjobs.com/companies/natera/jobs/senior-software-vv-engineer-880051
 https://remotefirstjobs.com/companies/natera/jobs/senior-strategic-program-manager-879011
 https://remotefirstjobs.com/companies/natera/jobs/seniorlead-bioinformatics-scientist-multicancer-early-detection-870528
@@ -10905,6 +11036,7 @@ https://remotefirstjobs.com/companies/netcompany/jobs/senior-ai-developer-870295
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-ai-engineer-865619
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-ai-engineer-869245
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-ai-engineer-869248
+https://remotefirstjobs.com/companies/netcompany/jobs/senior-frontend-developer-893805
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-fullstack-software-engineer-880966
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-interaction-designer-870287
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-interaction-designer-870299
@@ -10919,11 +11051,15 @@ https://remotefirstjobs.com/companies/netcompany/jobs/senior-security-consultant
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-service-desk-agent-880969
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-servicenow-developer-884768
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-architect-870715
+https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-java-aws-893811
+https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-java-aws-893817
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-java-aws-terraform-884785
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-javadevops-skills-required-870714
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-javadevops-skills-required-870716
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-net-873005
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-net-873007
+https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-net-and-terraform-893808
+https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-net-and-terraform-893820
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-python-870304
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-python-aws-terraform-873366
 https://remotefirstjobs.com/companies/netcompany/jobs/senior-software-developer-python-aws-terraform-873367
@@ -11047,6 +11183,8 @@ https://remotefirstjobs.com/companies/nice/jobs/marketing-manager-strategic-acco
 https://remotefirstjobs.com/companies/nice/jobs/noc-engineer-sre-862998
 https://remotefirstjobs.com/companies/nice/jobs/partner-account-manager-spain-873214
 https://remotefirstjobs.com/companies/nice/jobs/portfolio-solution-engineer-actimize-866163
+https://remotefirstjobs.com/companies/nice/jobs/project-associate-893742
+https://remotefirstjobs.com/companies/nice/jobs/qa-engineer-893738
 https://remotefirstjobs.com/companies/nice/jobs/senior-customer-success-manager-867654
 https://remotefirstjobs.com/companies/nice/jobs/senior-technical-account-manager-866681
 https://remotefirstjobs.com/companies/nice/jobs/senior-technical-support-engineer-867228
@@ -11074,6 +11212,7 @@ https://remotefirstjobs.com/companies/nium/jobs/director-engineering-882841
 https://remotefirstjobs.com/companies/nium/jobs/senior-software-engineer-889985
 https://remotefirstjobs.com/companies/nomi-health/jobs/project-manager-implementations-867706
 https://remotefirstjobs.com/companies/noodle/jobs/lead-engineer-engineering-edge-product-suite-866098
+https://remotefirstjobs.com/companies/noodle/jobs/lead-engineer-engineering-edge-product-suite-893814
 https://remotefirstjobs.com/companies/northbeam/jobs/senior-it-systems-engineer-890296
 https://remotefirstjobs.com/companies/northbeam/jobs/software-engineer-data-systems-python-864686
 https://remotefirstjobs.com/companies/northbeam/jobs/software-engineer-python-864675
@@ -11282,6 +11421,7 @@ https://remotefirstjobs.com/companies/parloa/jobs/manager-forward-deployed-engin
 https://remotefirstjobs.com/companies/parloa/jobs/senior-partner-agent-architect-uk-865656
 https://remotefirstjobs.com/companies/parse-biosciences/jobs/district-sales-manager-western-central-us-canada-single-cell-sequencing-888715
 https://remotefirstjobs.com/companies/parse-biosciences/jobs/product-manager-single-cell-sequencing-tech-872834
+https://remotefirstjobs.com/companies/parse-biosciences/jobs/product-marketing-manager-remote-893773
 https://remotefirstjobs.com/companies/partsbase-inc/jobs/financial-controller-874270
 https://remotefirstjobs.com/companies/partsbase-inc/jobs/forward-deployed-engineer-872947
 https://remotefirstjobs.com/companies/partsbase-inc/jobs/gtm-engineer-882038
@@ -11291,6 +11431,7 @@ https://remotefirstjobs.com/companies/pathstream/jobs/staff-software-engineer-88
 https://remotefirstjobs.com/companies/pathward/jobs/ai-analyst-sr-ai-forward-deployed-engineer-881322
 https://remotefirstjobs.com/companies/pathward/jobs/director-identity-and-access-management-872655
 https://remotefirstjobs.com/companies/pathward/jobs/director-technology-governance-risk-compliance-grc-881321
+https://remotefirstjobs.com/companies/pathward/jobs/platform-analyst-senior-893762
 https://remotefirstjobs.com/companies/pathward/jobs/software-engineer-principal-880660
 https://remotefirstjobs.com/companies/patientpoint/jobs/senior-software-engineer-ad-tech-873951
 https://remotefirstjobs.com/companies/patientpoint/jobs/sr-engineering-managerandroid-device-platforms-864500
@@ -11358,8 +11499,10 @@ https://remotefirstjobs.com/companies/pearl-talent/jobs/remote-fullstack-softwar
 https://remotefirstjobs.com/companies/pearl-talent/jobs/remote-it-clinical-systems-support-specialist-871558
 https://remotefirstjobs.com/companies/pearl-talent/jobs/remote-operations-project-associate-866083
 https://remotefirstjobs.com/companies/pearl-talent/jobs/remote-senior-backend-engineer-872133
+https://remotefirstjobs.com/companies/pearl-talent/jobs/remote-technical-support-engineer-893830
 https://remotefirstjobs.com/companies/pearl-talent/jobs/remote-technical-support-specialist-876986
 https://remotefirstjobs.com/companies/pendoio/jobs/contractor-forward-deployed-engineer-pendo-predict-865215
+https://remotefirstjobs.com/companies/pendoio/jobs/creative-director-narrative-893920
 https://remotefirstjobs.com/companies/pendoio/jobs/staff-software-engineer-888544
 https://remotefirstjobs.com/companies/penn-interactive/jobs/senior-software-engineer-sportsbook-platform-881541
 https://remotefirstjobs.com/companies/penn-interactive/jobs/senior-software-engineer-sportsbook-platform-881545
@@ -11425,6 +11568,7 @@ https://remotefirstjobs.com/companies/pindrop/jobs/senior-software-engineer-capt
 https://remotefirstjobs.com/companies/pindrop/jobs/senior-software-engineer-capture-869120
 https://remotefirstjobs.com/companies/pindrop/jobs/software-engineer-authentication-869119
 https://remotefirstjobs.com/companies/pindrop/jobs/staff-software-engineer-authentication-869121
+https://remotefirstjobs.com/companies/pindrop/jobs/vice-president-product-monetization-operations-893913
 https://remotefirstjobs.com/companies/pindrop/jobs/vp-people-operations-875266
 https://remotefirstjobs.com/companies/pingwind-inc/jobs/artificial-intelligence-engineer-865023
 https://remotefirstjobs.com/companies/pingwind-inc/jobs/configuration-management-documentation-specialisttech-writer-865018
@@ -11471,6 +11615,7 @@ https://remotefirstjobs.com/companies/pluribus-digital/jobs/evergreen-senior-sof
 https://remotefirstjobs.com/companies/plus-power/jobs/sr-accounts-payable-specialist-battery-storage-870735
 https://remotefirstjobs.com/companies/pma-consultants/jobs/sr-project-manager-00627-886690
 https://remotefirstjobs.com/companies/pmv-pharmaceuticals-inc/jobs/executive-director-biostatistics-873900
+https://remotefirstjobs.com/companies/podium/jobs/data-engineer-893756
 https://remotefirstjobs.com/companies/podium/jobs/regional-customer-success-manager-automotive-866849
 https://remotefirstjobs.com/companies/podium/jobs/senior-software-engineer-863198
 https://remotefirstjobs.com/companies/pointclickcare/jobs/canada-software-training-specialist-clinical-865391
@@ -11750,6 +11895,8 @@ https://remotefirstjobs.com/companies/red-ventures/jobs/ai-engineering-manager-p
 https://remotefirstjobs.com/companies/red-ventures/jobs/group-ai-product-manager-compass-platform-888600
 https://remotefirstjobs.com/companies/red-ventures/jobs/senior-ai-engineer-platform-893301
 https://remotefirstjobs.com/companies/redbee/jobs/senior-machine-learning-engineer-884691
+https://remotefirstjobs.com/companies/reddit/jobs/engineering-manager-ad-formats-foundation-893737
+https://remotefirstjobs.com/companies/reddit/jobs/engineering-manager-reddit-perspectives-893736
 https://remotefirstjobs.com/companies/reddit/jobs/ios-software-engineer-consumer-engineering-867657
 https://remotefirstjobs.com/companies/reddit/jobs/principal-engineer-security-886754
 https://remotefirstjobs.com/companies/reddit/jobs/senior-software-engineer-grc-878972
@@ -11824,8 +11971,10 @@ https://remotefirstjobs.com/companies/ridgeline/jobs/strategic-sales-executive-8
 https://remotefirstjobs.com/companies/ridgeline/jobs/vice-president-partnerships-alliances-881047
 https://remotefirstjobs.com/companies/rightway/jobs/analytics-engineer-unity-864046
 https://remotefirstjobs.com/companies/rightway/jobs/founding-engineer-commercial-systems-867620
+https://remotefirstjobs.com/companies/rightway/jobs/manager-smb-pbm-sales-893898
 https://remotefirstjobs.com/companies/rightway/jobs/rvp-pbm-enterprise-sales-864049
 https://remotefirstjobs.com/companies/rightway/jobs/security-grc-manager-870592
+https://remotefirstjobs.com/companies/rightway/jobs/senior-manager-pbm-sales-midwestsouth-central-893881
 https://remotefirstjobs.com/companies/ripjar/jobs/content-marketing-specialist-889814
 https://remotefirstjobs.com/companies/ripjar/jobs/data-scientist-core-analytics-889815
 https://remotefirstjobs.com/companies/ripple-effect/jobs/compliance-analyst-full-time-865528
@@ -11980,6 +12129,7 @@ https://remotefirstjobs.com/companies/samsara/jobs/strategic-implementation-cons
 https://remotefirstjobs.com/companies/samsara/jobs/technical-account-manager-875333
 https://remotefirstjobs.com/companies/samsara/jobs/technical-account-manager-876451
 https://remotefirstjobs.com/companies/samsara/jobs/technical-account-manager-mexico-883710
+https://remotefirstjobs.com/companies/samsung-sds/jobs/senior-account-executive-893812
 https://remotefirstjobs.com/companies/sana-commerce/jobs/business-development-representative-dutch-speaking-881383
 https://remotefirstjobs.com/companies/sana-commerce/jobs/business-development-representative-german-speaking-881378
 https://remotefirstjobs.com/companies/sana-commerce/jobs/business-development-representative-uki-english-speaking-881371
@@ -11992,6 +12142,7 @@ https://remotefirstjobs.com/companies/sardine/jobs/software-engineer-backend-871
 https://remotefirstjobs.com/companies/sardine/jobs/support-engineer-europe-873444
 https://remotefirstjobs.com/companies/sb-energy/jobs/senior-manager-contracts-data-center-865693
 https://remotefirstjobs.com/companies/sc-and-a-inc/jobs/health-physicistnuclear-engineer-874377
+https://remotefirstjobs.com/companies/schoolinks/jobs/business-development-representative-893781
 https://remotefirstjobs.com/companies/science-37/jobs/contract-clinical-research-coordinator-864262
 https://remotefirstjobs.com/companies/science-37/jobs/field-nursing-operations-manager-northeast-874974
 https://remotefirstjobs.com/companies/scitec-inc/jobs/remote-sensing-opir-subject-matter-expert-882314
@@ -12023,6 +12174,7 @@ https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-industria
 https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-launch-management-engineer-logistics-887736
 https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-launch-management-engineer-paint-shop-881387
 https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-measuring-870450
+https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-paint-shop-planningplc-controls-893975
 https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-press-shop-881930
 https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-vehicle-order-control-870449
 https://remotefirstjobs.com/companies/scout-motors-inc/jobs/sr-integration-engineer-876426
@@ -12440,6 +12592,7 @@ https://remotefirstjobs.com/companies/strive-health/jobs/associate-support-86792
 https://remotefirstjobs.com/companies/strive-health/jobs/director-data-engineering-882642
 https://remotefirstjobs.com/companies/strive-health/jobs/it-support-specialist-882644
 https://remotefirstjobs.com/companies/strive-health/jobs/sr-manager-engineering-882241
+https://remotefirstjobs.com/companies/strive-health/jobs/sr-manager-engineering-893728
 https://remotefirstjobs.com/companies/strive-health/jobs/staff-software-engineer-871043
 https://remotefirstjobs.com/companies/strive-health/jobs/staff-software-engineer-883861
 https://remotefirstjobs.com/companies/strive-health/jobs/system-administrator-874961
@@ -12455,6 +12608,7 @@ https://remotefirstjobs.com/companies/studs/jobs/associate-director-fpa-876953
 https://remotefirstjobs.com/companies/sugarcrm/jobs/software-technical-writer-862899
 https://remotefirstjobs.com/companies/super-dispatch/jobs/customer-support-representative-893335
 https://remotefirstjobs.com/companies/supportyourapp/jobs/american-english-tier-1-phone-support-specialist-remote-latam-887720
+https://remotefirstjobs.com/companies/supportyourapp/jobs/creator-sourcing-onboarding-specialist-latam-remotely-893957
 https://remotefirstjobs.com/companies/supportyourapp/jobs/english-c1-customer-support-consultant-remote-876215
 https://remotefirstjobs.com/companies/supportyourapp/jobs/english-c1-customer-support-consultant-shortterm-remote-879398
 https://remotefirstjobs.com/companies/supportyourapp/jobs/english-c1-fulfillment-support-specialist-remote-872701
@@ -12476,6 +12630,7 @@ https://remotefirstjobs.com/companies/supportyourapp/jobs/english-c2native-inbou
 https://remotefirstjobs.com/companies/supportyourapp/jobs/english-c2native-inbound-call-agent-remote-873450
 https://remotefirstjobs.com/companies/supportyourapp/jobs/fluent-english-application-support-specialist-eu-remote-872706
 https://remotefirstjobs.com/companies/supportyourapp/jobs/fluent-english-customer-support-consultant-eu-remote-872700
+https://remotefirstjobs.com/companies/supportyourapp/jobs/fluent-english-customer-support-consultant-remote-893963
 https://remotefirstjobs.com/companies/supportyourapp/jobs/fluent-english-french-customer-support-consultant-remote-871565
 https://remotefirstjobs.com/companies/supportyourapp/jobs/fluent-english-french-video-editor-for-social-media-content-remote-890326
 https://remotefirstjobs.com/companies/supportyourapp/jobs/fluent-english-fullcycle-sales-representative-remote-880940
@@ -12656,6 +12811,8 @@ https://remotefirstjobs.com/companies/tailscale/jobs/customer-account-executive-
 https://remotefirstjobs.com/companies/tailscale/jobs/developer-relations-engineer-882662
 https://remotefirstjobs.com/companies/tailscale/jobs/developer-relations-engineer-882664
 https://remotefirstjobs.com/companies/tailscale/jobs/developer-relations-engineer-882665
+https://remotefirstjobs.com/companies/tailscale/jobs/director-of-people-operations-systems-governance-893907
+https://remotefirstjobs.com/companies/tailscale/jobs/director-of-people-operations-systems-governance-893908
 https://remotefirstjobs.com/companies/tailscale/jobs/enterprise-account-executive-865649
 https://remotefirstjobs.com/companies/tailscale/jobs/enterprise-account-executive-866063
 https://remotefirstjobs.com/companies/tailscale/jobs/head-of-communications-875823
@@ -12776,6 +12933,7 @@ https://remotefirstjobs.com/companies/tekmetric/jobs/senior-manager-strategic-fi
 https://remotefirstjobs.com/companies/tekmetric/jobs/senior-technical-recruiter-product-engineering-881936
 https://remotefirstjobs.com/companies/telefonica-tech/jobs/technical-services-engineer-workplace-893435
 https://remotefirstjobs.com/companies/teleperformance/jobs/team-leader-tech-sales-manager-for-cloud-880942
+https://remotefirstjobs.com/companies/telesat/jobs/cloud-systems-administrator-893879
 https://remotefirstjobs.com/companies/telesat/jobs/user-terminal-program-manager-milka-866057
 https://remotefirstjobs.com/companies/telnyx/jobs/ai-forward-deployed-engineer-879845
 https://remotefirstjobs.com/companies/telnyx/jobs/technical-product-manager-developer-experience-productled-growth-874940
@@ -12892,6 +13050,7 @@ https://remotefirstjobs.com/companies/the-codest/jobs/senior-product-manager-889
 https://remotefirstjobs.com/companies/the-codest/jobs/senior-qa-automation-engineer-874799
 https://remotefirstjobs.com/companies/the-codest/jobs/solutionfullstack-engineer-python-js-ai-first-874801
 https://remotefirstjobs.com/companies/the-codest/jobs/solutionfullstack-engineer-pythonpythonjava-js-ai-first-871358
+https://remotefirstjobs.com/companies/the-honor-foundation/jobs/senior-staff-platform-engineer-infra-devops-893980
 https://remotefirstjobs.com/companies/the-honor-foundation/jobs/staff-platform-engineer-infra-devops-881941
 https://remotefirstjobs.com/companies/the-hunley-group-llc/jobs/solution-architect-879487
 https://remotefirstjobs.com/companies/the-job-sauce/jobs/engineering-leader-crs-882801
@@ -12900,7 +13059,9 @@ https://remotefirstjobs.com/companies/the-scion-group/jobs/regional-property-man
 https://remotefirstjobs.com/companies/the-tie/jobs/director-of-sales-remote-865022
 https://remotefirstjobs.com/companies/thinkahead-consultant-psychologist-pty-ltd/jobs/client-operations-specialist-emea-883779
 https://remotefirstjobs.com/companies/thorn/jobs/director-of-machine-learning-artificial-intelligence-866734
+https://remotefirstjobs.com/companies/thorn/jobs/senior-software-engineer-893763
 https://remotefirstjobs.com/companies/thorn/jobs/senior-support-engineer-tooling-automation-866740
+https://remotefirstjobs.com/companies/thorn/jobs/staff-software-engineer-893774
 https://remotefirstjobs.com/companies/tia/jobs/business-automation-engineer-871309
 https://remotefirstjobs.com/companies/tide/jobs/director-of-engineering-commercial-services-888468
 https://remotefirstjobs.com/companies/tide/jobs/engineering-manager-payroll-890354
@@ -13040,6 +13201,7 @@ https://remotefirstjobs.com/companies/trustonic/jobs/client-success-manager-8914
 https://remotefirstjobs.com/companies/trustonic/jobs/senior-software-engineer-backend-890488
 https://remotefirstjobs.com/companies/trustpilot/jobs/senior-account-executive-887459
 https://remotefirstjobs.com/companies/tubi/jobs/senior-software-engineer-cobalt-866833
+https://remotefirstjobs.com/companies/tubi/jobs/senior-software-engineer-ios-893903
 https://remotefirstjobs.com/companies/tubi/jobs/supervisor-content-operations-877986
 https://remotefirstjobs.com/companies/tulip-interfaces/jobs/senior-enterprise-account-executive-general-manufacturing-877388
 https://remotefirstjobs.com/companies/tulip-interfaces/jobs/technical-account-manager-863454
@@ -13126,6 +13288,9 @@ https://remotefirstjobs.com/companies/twilio/jobs/senior-solutions-engineer-8680
 https://remotefirstjobs.com/companies/twilio/jobs/senior-solutions-engineer-877970
 https://remotefirstjobs.com/companies/twilio/jobs/senior-strategic-account-executive-875595
 https://remotefirstjobs.com/companies/twilio/jobs/senior-strategic-account-executive-central-emea-889897
+https://remotefirstjobs.com/companies/twilio/jobs/software-development-engineer-l2-893959
+https://remotefirstjobs.com/companies/twilio/jobs/software-development-engineer-l3-893958
+https://remotefirstjobs.com/companies/twilio/jobs/software-development-engineer-l3-893961
 https://remotefirstjobs.com/companies/twilio/jobs/software-engineer-889887
 https://remotefirstjobs.com/companies/twilio/jobs/software-engineer-l2-messaging-channels-team-871115
 https://remotefirstjobs.com/companies/twilio/jobs/staff-machine-learning-engineer-875599
@@ -13137,6 +13302,8 @@ https://remotefirstjobs.com/companies/twilio/jobs/strategic-account-executive-87
 https://remotefirstjobs.com/companies/twilio/jobs/strategic-account-executive-887726
 https://remotefirstjobs.com/companies/twilio/jobs/technical-support-engineer-2-868031
 https://remotefirstjobs.com/companies/twilio/jobs/technical-support-engineer-2-868120
+https://remotefirstjobs.com/companies/twilio/jobs/technical-support-engineer-2-893955
+https://remotefirstjobs.com/companies/twilio/jobs/technical-support-engineer-2-893962
 https://remotefirstjobs.com/companies/twilio/jobs/technical-support-engineer-863423
 https://remotefirstjobs.com/companies/twilio/jobs/technical-support-expert-2-865013
 https://remotefirstjobs.com/companies/twilio/jobs/technical-support-expert-2-875036
@@ -13179,6 +13346,8 @@ https://remotefirstjobs.com/companies/updater/jobs/enterprise-accounts-director-
 https://remotefirstjobs.com/companies/upkeep/jobs/account-executive-install-base-883171
 https://remotefirstjobs.com/companies/upkeep/jobs/customer-success-manager-878355
 https://remotefirstjobs.com/companies/upkeep/jobs/director-revenue-strategy-operations-863541
+https://remotefirstjobs.com/companies/upkeep/jobs/enterprise-account-executive-893724
+https://remotefirstjobs.com/companies/upkeep/jobs/enterprise-account-executive-893726
 https://remotefirstjobs.com/companies/upkeep/jobs/manager-business-development-878356
 https://remotefirstjobs.com/companies/urban-grid/jobs/performance-engineer-872583
 https://remotefirstjobs.com/companies/urban-grid/jobs/strategy-planning-analyst-889831
@@ -13193,6 +13362,7 @@ https://remotefirstjobs.com/companies/urrly/jobs/software-engineer-midlevelsenio
 https://remotefirstjobs.com/companies/urthecast/jobs/account-manager-esa-eu-865537
 https://remotefirstjobs.com/companies/urthecast/jobs/sales-development-representative-apac-874911
 https://remotefirstjobs.com/companies/urthecast/jobs/sales-engineer-apac-869711
+https://remotefirstjobs.com/companies/urthecast/jobs/vp-products-analytics-893897
 https://remotefirstjobs.com/companies/us-department-of-veterans-affairs/jobs/application-tester-864495
 https://remotefirstjobs.com/companies/us-department-of-veterans-affairs/jobs/servicenow-developer-868723
 https://remotefirstjobs.com/companies/uworld/jobs/contract-ap-chemistry-teacher-curriculum-developer-886782
@@ -13221,6 +13391,7 @@ https://remotefirstjobs.com/companies/vattenfall/jobs/senior-sap-solution-archit
 https://remotefirstjobs.com/companies/vattenfall/jobs/software-engineer-mwd-887464
 https://remotefirstjobs.com/companies/vectara/jobs/202611-seniorstaff-software-engineer-878191
 https://remotefirstjobs.com/companies/vectara/jobs/seniorstaff-software-engineer-878552
+https://remotefirstjobs.com/companies/vectara/jobs/seniorstaff-software-engineer-893725
 https://remotefirstjobs.com/companies/veepee/jobs/staff-engineer-barcelona-wmx-890269
 https://remotefirstjobs.com/companies/veilsun-inc/jobs/ai-technical-lead-878949
 https://remotefirstjobs.com/companies/veilsun-inc/jobs/quickbase-technical-lead-875853
@@ -13289,13 +13460,23 @@ https://remotefirstjobs.com/companies/versapay/jobs/technical-support-specialist
 https://remotefirstjobs.com/companies/versapay/jobs/technical-support-specialist-882036
 https://remotefirstjobs.com/companies/version-1/jobs/aws-architect-contract-role-889822
 https://remotefirstjobs.com/companies/version-1/jobs/delivery-manager-890601
+https://remotefirstjobs.com/companies/version-1/jobs/devops-engineer-893867
+https://remotefirstjobs.com/companies/version-1/jobs/devops-lead-cloud-devops-architect-893856
 https://remotefirstjobs.com/companies/version-1/jobs/java-developer-883456
 https://remotefirstjobs.com/companies/version-1/jobs/junior-servicenow-consultant-864178
+https://remotefirstjobs.com/companies/version-1/jobs/mobile-applications-technical-lead-java-893868
 https://remotefirstjobs.com/companies/version-1/jobs/oracle-hcm-cloud-consultant-midlevel-offshore-890600
 https://remotefirstjobs.com/companies/version-1/jobs/outsystems-technical-lead-890278
+https://remotefirstjobs.com/companies/version-1/jobs/principal-java-developer-893871
+https://remotefirstjobs.com/companies/version-1/jobs/senior-data-engineer-893866
+https://remotefirstjobs.com/companies/version-1/jobs/senior-devops-engineer-azure-terraform-devsecops-893863
+https://remotefirstjobs.com/companies/version-1/jobs/senior-java-developer-893861
+https://remotefirstjobs.com/companies/version-1/jobs/senior-net-developer-893860
 https://remotefirstjobs.com/companies/version-1/jobs/servicenow-developer-890283
 https://remotefirstjobs.com/companies/version-1/jobs/technical-architect-889821
+https://remotefirstjobs.com/companies/version-1/jobs/technology-principal-commercial-services-893858
 https://remotefirstjobs.com/companies/vestd/jobs/marketing-lead-india-868095
+https://remotefirstjobs.com/companies/vestd/jobs/marketing-lead-india-893911
 https://remotefirstjobs.com/companies/vestd/jobs/sales-development-representative-india-890227
 https://remotefirstjobs.com/companies/vetcove/jobs/chief-of-staff-874332
 https://remotefirstjobs.com/companies/vetcove/jobs/head-of-enterprise-business-development-872991
@@ -13375,6 +13556,7 @@ https://remotefirstjobs.com/companies/we-are-rosie/jobs/technical-aeogeo-special
 https://remotefirstjobs.com/companies/weedmaps/jobs/senior-software-engineer-remote-880895
 https://remotefirstjobs.com/companies/welbehealth/jobs/engineering-manager-866106
 https://remotefirstjobs.com/companies/welbehealth/jobs/technical-product-manager-881028
+https://remotefirstjobs.com/companies/wellmark-blue-cross-and-blue-shield/jobs/software-engineer-enterprise-data-services-open-to-hiring-at-the-senior-level-893809
 https://remotefirstjobs.com/companies/wellthy/jobs/analytics-engineer-879882
 https://remotefirstjobs.com/companies/western-digital/jobs/hardware-pcb-layout-engineer-892515
 https://remotefirstjobs.com/companies/wheel/jobs/director-customer-support-866152
@@ -13723,6 +13905,7 @@ https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remo
 https://weworkremotely.com/remote-jobs/stripe-abuse-research-engineer
 https://weworkremotely.com/remote-jobs/tailscale-analytics-engineer-data
 https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation
+https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us
 https://weworkremotely.com/remote-jobs/toggl-senior-full-stack
 https://weworkremotely.com/remote-jobs/toptal-ai-engineer-agentic-systems
 https://weworkremotely.com/remote-jobs/toptal-apigee-engineer-for-global-consumer-food-company
@@ -13757,6 +13940,7 @@ https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-docum
 https://weworkremotely.com/remote-jobs/webflow-senior-infrastructure-engineer
 https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer
 https://weworkremotely.com/remote-jobs/wevote-financial-controller-1
+https://weworkremotely.com/remote-jobs/wevote-managing-editor-volunteer
 https://weworkremotely.com/remote-jobs/wevote-newsletter-team-co-lead
 https://weworkremotely.com/remote-jobs/wisevu-web-development-project-manager
 https://weworkremotely.com/remote-jobs/wonderdog-full-stack-product-engineer-agentic-first
